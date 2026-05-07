@@ -1,6 +1,6 @@
 module github.com/berachain/polaris/contracts
 
-go 1.21.6
+go 1.23
 
 require github.com/ethereum/go-ethereum v1.13.10
 
@@ -54,7 +54,7 @@ require (
 	golang.org/x/sys v0.16.0 // indirect
 	golang.org/x/time v0.5.0 // indirect
 	golang.org/x/tools v0.16.1 // indirect
-	google.golang.org/protobuf v1.32.0 // indirect
+	google.golang.org/protobuf v1.36.11 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1 // indirect
 	rsc.io/tmplfunc v0.0.3 // indirect
 )
